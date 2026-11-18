@@ -1,0 +1,15 @@
+# VM images and ISOs
+*.utm/
+*.qcow2
+*.iso
+*.vmdk
+*.img
+
+# Secrets
+.env
+*.key
+*.pem
+passwords*
+
+# macOS
+.DS_Store
