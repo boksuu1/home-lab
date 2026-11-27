@@ -36,8 +36,8 @@ Custom rule in `/var/ossec/etc/rules/local_rules.xml` (full file in `detections/
 The rule matches Sysmon process-creation events where the image is `schtasks.exe` and the command line contains `/create`.
 
 ## Screenshots
-![Alert list](03-scheduled-task-alerts.png)
-![Alert details](03-scheduled-task-details.png)
+![Alert list](alerts.png)
+![Alert details](details.png)
 
 ## Takeaways
 Built-in rules have gaps, and Sysmon data makes it easy to fill them. Known limitations: the rule will also fire on legitimate admin tasks, and it does not detect tasks created through other methods (the Task Scheduler API, PowerShell `Register-ScheduledTask`).
