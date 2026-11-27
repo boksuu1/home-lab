@@ -22,8 +22,8 @@ Sysmon recorded the process creation (Event ID 1), the agent forwarded it to the
 Rule 92057 is built into Wazuh.
 
 ## Screenshots
-![Alert list](01-encoded-powershell-alerts.png)
-![Alert details](01-encoded-powershell-details.png)
+![Alert list](alerts.png)
+![Alert details](details.png)
 
 ## Takeaways
 Default Wazuh rules are enough to catch this technique when Sysmon is installed. Without Sysmon, the full command line would not be in the logs.
