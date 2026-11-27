@@ -29,8 +29,8 @@ The group change (60154) is the most important one: it is rated level 12 because
 All alerts come from built-in Wazuh rules. No custom rule was needed.
 
 ## Screenshots
-![Alert list](02-local-admin-alerts.png)
-![Alert details](02-local-admin-details.png)
+![Alert list](alerts.png)
+![Alert details](details.png)
 
 ## Takeaways
 Wazuh covers account creation and group changes out of the box. A realistic alert chain is 60109 followed by 60154 for the same account within a short time.
