@@ -17,6 +17,7 @@ Everything runs in UTM and OrbStack on a MacBook Air M5, on an isolated lab netw
 * [01 Encoded PowerShell](scenarios/01-encoded-powershell/) (T1059.001): built-in Wazuh rule 92057
 * [02 Local admin account creation](scenarios/02-local-admin/) (T1136.001, T1098): built-in rules 60109, 60154
 * [03 Persistence via scheduled task](scenarios/03-scheduled-task/) (T1053.005): **custom rule 100002**, see [`detections/local_rules.xml`](detections/local_rules.xml)
+* [04 SSH brute force](scenarios/04-ssh-bruteforce/) (T1110): built-in rules 2502, 5758
 
 ## Repository
 
