@@ -19,6 +19,7 @@ Everything runs in UTM and OrbStack on a MacBook Air M5, on an isolated lab netw
 * [03 Persistence via scheduled task](scenarios/03-scheduled-task/) (T1053.005): **custom rule 100002**, see [`detections/local_rules.xml`](detections/local_rules.xml)
 * [04 SSH brute force](scenarios/04-ssh-bruteforce/) (T1110): built-in rules 2502, 5758
 * [05 Port scan detection](scenarios/05-port-scan-detection/) (T1046): **custom Suricata rule**, see [`detections/suricata_local.rules`](detections/suricata_local.rules)
+* [06 SQL injection](scenarios/06-sqli/) (T1190): built-in Suricata/ET rule, see scenario for a Suricata config fix
 
 ## Repository
 
