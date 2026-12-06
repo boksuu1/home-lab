@@ -20,6 +20,7 @@ Everything runs in UTM and OrbStack on a MacBook Air M5, on an isolated lab netw
 * [04 SSH brute force](scenarios/04-ssh-bruteforce/) (T1110): built-in rules 2502, 5758
 * [05 Port scan detection](scenarios/05-port-scan-detection/) (T1046): **custom Suricata rule**, see [`detections/suricata_local.rules`](detections/suricata_local.rules)
 * [06 SQL injection](scenarios/06-sqli/) (T1190): built-in Suricata/ET rule, see scenario for a Suricata config fix
+* [07 LSASS dump (Atomic Red Team)](scenarios/07-lsass-dump/) (T1003.001): **custom Wazuh rule**, see scenario for Sysmon coverage gaps found
 
 ## Repository
 
